@@ -1,4 +1,4 @@
-"""Write a modern job explained to grandma in one sentence to /output/entry.txt."""
+"""Write a prompt-engineer job explained to grandma as writing polite recipe cards for a robot chef that adds pineapple anyway, to /output/entry.txt."""
 
 import os
 
@@ -6,6 +6,7 @@ ENTRY = 'Grandma, as a prompt engineer I write very polite recipe cards for a ro
 
 
 def main(output_path="/output/entry.txt"):
+    assert ENTRY.strip(), "entry must not be empty"
     parent = os.path.dirname(output_path)
     if parent:
         os.makedirs(parent, exist_ok=True)
