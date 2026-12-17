@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = 'Grandma, I write instructions for a robot chef and argue when it cooks the wrong thing.'
+ENTRY = 'Grandma, as a prompt engineer I write very polite recipe cards for a robot chef, then argue when it adds pineapple anyway.'
 
 
 def main(output_path="/output/entry.txt"):
